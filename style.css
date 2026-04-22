@@ -1,0 +1,51 @@
+h1{
+    text-align: center;
+}
+
+h5{
+    text-align: center;
+}
+
+h2{
+    margin-right: 20px;
+}
+
+body{
+    background-color: rgb(223, 232, 240);
+}
+
+#h1taca{
+    text-align: center;
+}
+
+#h1taca2{
+    text-align: center;
+}
+
+#tabletaca{
+    border: 5px;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+#tabletaca th{
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+    margin: auto;
+}
+
+.tabletaca2{
+    border: 5px;
+    align-items: center;
+    border-collapse: collapse;
+    margin: auto;
+}
+
+.tabletaca2 td{
+     border: 1px solid black;
+      padding: 10px;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    margin: auto;
+    
+}
